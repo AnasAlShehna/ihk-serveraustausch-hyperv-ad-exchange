@@ -62,5 +62,3 @@ Dieses Repository dokumentiert das IHK‑Projekt: Austausch eines physischen Hyp
 - Anas AlShehna  
 - Repository: `ihk-serveraustausch-hyperv-ad-exchange`
 
----
-Kurz: das README jetzt أفضل كهكيل عام للـProjektarbeit — لاحقاً نضيف التفصيل لكل ملف في `docs/` ونسخ السكربتات في `infra/`.
